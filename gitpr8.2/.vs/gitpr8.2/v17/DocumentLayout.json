@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\pr8.2\\gitpr8.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF1469DB-BD26-4090-90C9-A7DA5782B8B2}|..\\UnitTest1\\UnitTest1.vcxproj|D:\\university\\pr8.2\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97020186-5DAC-4157-829C-26526A4D48A0}|gitpr8.2.vcxproj|D:\\university\\pr8.2\\gitpr8.2\\gitpr8.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{97020186-5DAC-4157-829C-26526A4D48A0}|gitpr8.2.vcxproj|solutionrelative:gitpr8.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "D:\\university\\pr8.2\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "D:\\university\\pr8.2\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "..\\UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-26T04:27:46.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "gitpr8.2.cpp",
+              "DocumentMoniker": "D:\\university\\pr8.2\\gitpr8.2\\gitpr8.2.cpp",
+              "RelativeDocumentMoniker": "gitpr8.2.cpp",
+              "ToolTip": "D:\\university\\pr8.2\\gitpr8.2\\gitpr8.2.cpp",
+              "RelativeToolTip": "gitpr8.2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-26T04:25:31.987Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
